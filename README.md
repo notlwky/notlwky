@@ -1,21 +1,22 @@
-<div align="center">
+# notlwky
 
-<p>
-  <strong>Independent software developer</strong>
-  <br />
-  <a href="https://ctlx.app">ctlx.app</a>
-</p>
+I build software. It gets more maintenance than I do.
 
-<br />
+```console
+$ systemctl status serotonin
+● serotonin.service - Serotonin (third-party)
+     Loaded: loaded (/etc/pharmacy/citalopram; enabled)
+     Active: active (running) since this morning, with food
 
-<p>
-  Building software is easier than maintaining a functioning brain.
-</p>
+$ kill -9 depression
+kill: (depression): Operation not permitted
 
-<p>
-  <code>citalopram</code> · A critical runtime dependency.
-</p>
+$ man therapy
+No manual entry for therapy
+```
 
-<sub>Mental stability: currently in beta.</sub>
+- **[Lowkey](https://lowkey.ctlx.app)**: Spotify, quieter. Unlike my head.
+- **[ctlx.app](https://ctlx.app)**: one page, redesigned every time I should be asleep.
+- **[rune-skill](https://github.com/notlwky/rune-skill)**: docs for AI agents. Someone has to read them, and it won't be me.
 
-</div>
+<sub>The previous usernames didn't make it. No flowers, please.</sub>
