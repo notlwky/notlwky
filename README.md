@@ -1,8 +1,7 @@
-# notlwky
-
-I build software. It gets more maintenance than I do.
-
 ```console
+$ whoami
+notlwky, unfortunately
+
 $ systemctl status serotonin
 ● serotonin.service - Serotonin (third-party)
      Loaded: loaded (/etc/pharmacy/citalopram; enabled)
